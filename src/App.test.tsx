@@ -1,18 +1,20 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { App } from '@/App';
 
-describe('App (base tecnica Etapa 2)', () => {
-  it('renderiza la estructura base con tokens del Design System y alias resueltos', () => {
+describe('App (Interfaz principal POS — Etapa 7)', () => {
+  it('renderiza el layout principal del POS con barra superior, sidebar y catalogo local', async () => {
     render(<App />);
 
-    expect(
-      screen.getByRole('heading', {
-        name: /Entorno Frontend POS Offline-First configurado/i,
-      }),
-    ).toBeInTheDocument();
+    expect(screen.getByText(/PuntoVentas POS/i)).toBeInTheDocument();
+    expect(screen.getByText(/Sucursal Centro \(Demo\)/i)).toBeInTheDocument();
+    expect(screen.getByText(/CAJA-01/i)).toBeInTheDocument();
+    expect(screen.getByText(/Online|Offline/i)).toBeInTheDocument();
 
-    expect(screen.getByRole('status')).toHaveTextContent(/En linea|Modo offline/i);
-    expect(screen.getByText('$0.00')).toHaveClass('cifra-tabular');
+    await waitFor(() => {
+      expect(screen.getAllByText(/Agua Natural 600ml \(Demo\)/i).length).toBeGreaterThan(
+        0,
+      );
+    });
   });
 });
