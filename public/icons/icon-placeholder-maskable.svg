@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Placeholder icono maskable PuntoVentas">
+  <!-- PLACEHOLDER TEMPORAL DE ICONO MASKABLE PWA (ETAPA 2) -->
+  <rect width="512" height="512" fill="#0F172A" />
+  <rect x="96" y="96" width="320" height="320" rx="28" fill="none" stroke="#0369A1" stroke-width="14" />
+  <text x="256" y="284" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="132" font-weight="700" fill="#F8FAFC">PV</text>
+  <text x="256" y="356" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="34" font-weight="600" fill="#94A3B8">POS</text>
+</svg>

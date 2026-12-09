@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@theme {
+  --color-pos-primary: var(--color-primary);
+  --color-pos-secondary: var(--color-secondary);
+  --color-pos-cta: var(--color-cta);
+  --color-pos-cta-hover: var(--color-cta-hover);
+  --color-pos-bg: var(--color-background);
+  --color-pos-surface: var(--color-surface);
+  --color-pos-surface-muted: var(--color-surface-muted);
+  --color-pos-border: var(--color-border);
+  --color-pos-border-subtle: var(--color-border-subtle);
+  --color-pos-text: var(--color-text);
+  --color-pos-text-muted: var(--color-text-muted);
+
+  --color-pos-success: var(--color-success);
+  --color-pos-success-bg: var(--color-success-bg);
+  --color-pos-warning: var(--color-warning);
+  --color-pos-warning-bg: var(--color-warning-bg);
+  --color-pos-danger: var(--color-danger);
+  --color-pos-danger-bg: var(--color-danger-bg);
+  --color-pos-info: var(--color-info);
+  --color-pos-info-bg: var(--color-info-bg);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-text);
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.cifra-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
